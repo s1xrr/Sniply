@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="top" gradientUnits="userSpaceOnUse" x1="17" y1="24" x2="80" y2="10">
+      <stop offset="0.0000" stop-color="#FF7728"/>
+      <stop offset="0.5000" stop-color="#FFAE34"/>
+      <stop offset="1.0000" stop-color="#FFDD7C"/>
+    </linearGradient>
+    <linearGradient id="mid" gradientUnits="userSpaceOnUse" x1="27" y1="26" x2="70" y2="72">
+      <stop offset="0.0000" stop-color="#9D2041"/>
+      <stop offset="0.3333" stop-color="#E63820"/>
+      <stop offset="0.6667" stop-color="#FF7420"/>
+      <stop offset="1.0000" stop-color="#C32744"/>
+    </linearGradient>
+    <linearGradient id="end" gradientUnits="userSpaceOnUse" x1="13" y1="88" x2="84" y2="66">
+      <stop offset="0.0000" stop-color="#FF5727"/>
+      <stop offset="0.5000" stop-color="#FF7926"/>
+      <stop offset="1.0000" stop-color="#FFAA36"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#mid)" d="M13 46 Q11 43 13 34 L38 16 L82 49 Q86 52 87 54 Q89 57 87 66 L62 84 L18 51 Q14 48 13 46 Z"/>
+  <path fill="url(#top)" d="M13 46 Q9 40 14 30 L25 13 Q31 4 43 4 H91 Q95 4 93 8 L80 29 Q76 35 68 35 H26 Q15 35 13 46 Z"/>
+  <path fill="url(#end)" d="M87 54 Q91 60 86 70 L75 87 Q69 96 57 96 H9 Q5 96 7 92 L20 71 Q24 65 32 65 H74 Q85 65 87 54 Z"/>
+</svg>

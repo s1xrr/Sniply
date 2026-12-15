@@ -1,0 +1,10 @@
+/target/
+*.exe
+*.editing
+*.settings
+*.settings.*.tmp
+*.mp4
+*.lnk
+*.pdb
+Thumbs.db
+.DS_Store
